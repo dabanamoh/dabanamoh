@@ -6,7 +6,6 @@ I'm a Product Manager, a UI Designer and a Python Developer
 
 As a Product Manager, I am dedicated to driving innovation and delivering exceptional products. I have enhanced my expertise in Python, which allows me to contribute more effectively to my projects. Additionally, I bring a strong background in UI/UX design, enabling me to create user-centered solutions that meet market needs. I am passionate about leading cross-functional teams and conducting thorough market research to ensure successful product launches.
 
-* 🌍  I'm based in Kenya
 * ✉️  You can contact me at [dabana.mohammed@gmail.com](mailto:dabana.mohammed@gmail.com)
 * 🧠  I'm learning Advance Python concepts
 * 🤝  I'm open to collaborating on https://www.linkedin.com/in/mohammed-dabana/
